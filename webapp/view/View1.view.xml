@@ -1,0 +1,46 @@
+<mvc:View controllerName="com.dom.project1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:form="sap.ui.layout.form">
+    <Page id="page" title="{i18n>title}">
+
+
+    <content> 
+
+    <FlexBox  id="flexbox"
+      justifyContent="Center"
+      alignItems="Center"
+      height="100%">
+
+       <Panel  id="panelID"  width="350px" class="sapUiResponsiveMargin">
+
+       <ObjectHeader  id="objectHeaderID" title="User Information" icon="sap-icon://employee"  ></ObjectHeader>
+    
+     <form:SimpleForm 
+                    editable="true"
+                    id="formID"
+                    layout="ResponsiveGridLayout">
+
+        <Label  id="label"  text="name" />
+        <Input id="nameinput" value="{/name}"  placeholder="enter name"  />
+
+        <Label id="agelabel"  text="age" />
+        <Input id="ageinput"  value="{/age}"  placeholder="enter age"  type="Number" />
+         <Button
+                    text="Submit"
+                    icon="sap-icon://accept"
+                    type="Emphasized"
+                    press="onSubmit"
+                    id="ButtonID"
+                    class="sapUiSmallMarginTop"/>
+
+      
+  
+   </form:SimpleForm>
+     </Panel>
+   </FlexBox>
+
+  </content>
+  
+    </Page>
+</mvc:View>

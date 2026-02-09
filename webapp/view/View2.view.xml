@@ -1,0 +1,47 @@
+<mvc:View
+    controllerName="com.dom.project1.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+<Page  id="pageID1" title="User Details">
+
+    <content>
+
+        <FlexBox  id="flexID"
+            justifyContent="Center"
+            alignItems="Center"
+            height="100%">
+
+            <Panel  id="panelID1" width="500px" class="sapUiResponsiveMargin">
+
+               
+                <ObjectHeader  id="ObjectHeaderID"
+                    title="{/name}" 
+                    number="{/age}"
+                    numberUnit="Years"
+                    icon="sap-icon://employee"
+                     />
+
+              
+                <VBox  id="vboxID1" class="sapUiSmallMarginTop">
+
+                    <Text  id="textID" text="User successfully submitted!" />
+
+                </VBox>
+
+                <!-- Back Button -->
+                <Button id="buttonID"
+                    text="Back"
+                    icon="sap-icon://nav-back"
+                    press="onBack"
+                    class="sapUiSmallMarginTop"/>
+
+            </Panel>
+
+        </FlexBox>
+
+    </content>
+
+</Page>
+
+</mvc:View>
